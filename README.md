@@ -17,6 +17,17 @@ Email Me 👉 ✉️ **saantoshkumar20200905@gmail.com** For Collaboration/Proje
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
 
+## 🚀 Featured Projects
+
+### 🔢 Counter App
+
+A simple counter application built using HTML, CSS and JavaScript.
+
+- Increment, Decrement and Reset functionality.
+- Clean and responsive UI.
+
+[View Source Code](https://github.com/Santosh3631/Counter-App)
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=Santosh3631&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Santosh3631&theme=dark&hide_border=false)<br/>
