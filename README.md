@@ -1,12 +1,11 @@
 # 💫 Hi 👋, I'm Santosh Kumar
-**Aspiring MERN Stack Developer || Software Engineer || From India**
+**Aspiring Full Stack Developer || MERN Stack || Software Engineer 
 
 Email Me 👉 ✉️ **saantoshkumar20200905@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🌱 **I’m currently learning:** MERN Stack Development 
 - 👯 **I’m looking to collaborate on:** MERN Stack Project
-- 💬 **Ask me about:** MERN Stack,Javascript,React
-- 😄 **Pronouns:** Santosh 
+- 💬 **Ask me about:** MERN Stack, Javascript, React
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/santosh3631) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:santoshkumar20200905@gmail.com) 
