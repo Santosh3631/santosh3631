@@ -28,6 +28,16 @@ A simple counter application built using HTML, CSS and JavaScript.
 
 [View Source Code](https://github.com/Santosh3631/Counter-App)
 
+### 🎬 [BookMyShow Clone](https://santosh3631.github.io/BookMyShow/)
+
+A BookMyShow Clone built using HTML and CSS.
+
+- Movie browsing interface.
+- Responsive user interface.
+- Movie booking website design.
+
+[View Source Code](https://github.com/Santosh3631/BookMyShow)
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=Santosh3631&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Santosh3631&theme=dark&hide_border=false)<br/>
