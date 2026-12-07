@@ -19,7 +19,7 @@ Email Me 👉 ✉️ **saantoshkumar20200905@gmail.com** For Collaboration/Proje
 
 ## 🚀 Featured Projects
 
-### 🔢 [Counter App](https://github.com/Santosh3631/Counter-App)
+### 🔢 [Counter App](https://santosh3631.github.io/Counter-App/)
 
 A simple counter application built using HTML, CSS and JavaScript.
 
