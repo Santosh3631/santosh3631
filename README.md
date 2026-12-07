@@ -26,7 +26,7 @@ A simple counter application built using HTML, CSS and JavaScript.
 - Increment, Decrement and Reset functionality.
 - Clean and responsive UI.
 
-[View Source Code](https://santosh3631.github.io/Counter-App/)
+[View Source Code](https://github.com/Santosh3631/Counter-App)
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=Santosh3631&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
