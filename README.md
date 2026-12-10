@@ -48,7 +48,8 @@ A simple and interactive calculator web application built using HTML, CSS and Ja
 - Interactive calculator buttons.
 - Clean and responsive UI.
 
-[View Source Code](https://github.com/Santosh3631/Calculator-App)
+[View Source Code](https://github.com/Santosh3631/Calculator)
+
 
 ### 🎬 [BookMyShow Clone](https://santosh3631.github.io/BookMyShow/)
 
