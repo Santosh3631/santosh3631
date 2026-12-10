@@ -19,14 +19,16 @@ Email Me 👉 ✉️ **saantoshkumar20200905@gmail.com** For Collaboration/Proje
 
 ## 🚀 Featured Projects
 
-### 🔢 [Counter App](https://santosh3631.github.io/Counter-App/)
+### 🧮 [Calculator App](https://santosh3631.github.io/Calculator/)
 
-A simple counter application built using HTML, CSS and JavaScript.
+A simple and interactive calculator web application built using HTML, CSS and JavaScript.
 
-- Increment, Decrement and Reset functionality.
+- Basic arithmetic operations.
+- Clear and Delete functionality.
+- Interactive calculator buttons.
 - Clean and responsive UI.
 
-[View Source Code](https://github.com/Santosh3631/Counter-App)
+[View Source Code](https://github.com/Santosh3631/Calculator-App)
 
 ### 🎬 [BookMyShow Clone](https://santosh3631.github.io/BookMyShow/)
 
